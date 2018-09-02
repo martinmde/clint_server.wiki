@@ -5,10 +5,10 @@ Only the server can modify this file.
 
 Roles are :  
 
-server_admin \
-project_admin \
-editor \
-reader
+1. * **server_admin \**
+1. * **project_admin \**
+1. * **editor \**
+1. * **reader**
 
 server_admin has full access rights \
 project_admin  can modify (add) users assigned to his project\
@@ -17,14 +17,14 @@ reader  can only read his project contents
 
 A users.txt  file looks like that:\
 
-mac1rt server_admin  (none)\
-fle7rt project_admin  bmi380\
-fle7rt editor  bmi380\
-fle7rt editor bmi263\
-mac1rt editor  bmi380\
-ffischer reader bmi380\
-mac1rt project_admin bmi263\
-(none) (none) (none)
+**mac1rt server_admin  (none)\**
+**fle7rt project_admin  bmi380\**
+**fle7rt editor  bmi380\**
+**fle7rt editor bmi263\**
+**mac1rt editor  bmi380\**
+**ffischer reader bmi380\**
+**mac1rt project_admin bmi263\**
+**(none) (none) (none)**
 
 
 "(none) (none) (none)"  tells the file reader\
