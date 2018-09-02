@@ -13,3 +13,7 @@ The server directory looks like this:
 [projects.txt](https://github.com/martinmde/clint_server/wiki/projects.txt) (  accessible by all users)\
 [users.txt](https://github.com/martinmde/clint_server/wiki/users.txt) (  accessible by all users )\
 [passwords.txt](https://github.com/martinmde/clint_server/wiki/passwords.txt) (  accessible only by server )
+
+The root directory for the server is \
+c:\\client_server\\ \
+where projects.txt, users.txt and passwords.txt are stored as well as the project directories
