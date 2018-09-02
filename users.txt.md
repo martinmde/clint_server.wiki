@@ -20,13 +20,13 @@ Roles are :
 
 A users.txt  file looks like that:
 
-**mac1rt server_admin  (none)**
-**fle7rt project_admin  bmi380**
-**fle7rt editor  bmi380**
-**fle7rt editor bmi263**
-**mac1rt editor  bmi380**
-**ffischer reader bmi380**
-**mac1rt project_admin bmi263**
+**mac1rt server_admin  (none)**\
+**fle7rt project_admin  bmi380**\
+**fle7rt editor  bmi380**\
+**fle7rt editor bmi263**\
+**mac1rt editor  bmi380**\
+**ffischer reader bmi380**\
+**mac1rt project_admin bmi263**\
 **(none) (none) (none)**
 
 
