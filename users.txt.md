@@ -5,10 +5,13 @@ Only the server can modify this file.
 
 Roles are :  
 
-1.  **server_admin \**
-1.  **project_admin \**
-1.  **editor \**
+1.  **server_admin **
+1.  **project_admin **
+1.  **editor **
 1.  **reader**
+
+
+***
 
 1. server_admin has full access rights \
 1. project_admin  can modify (add) users assigned to his project\
