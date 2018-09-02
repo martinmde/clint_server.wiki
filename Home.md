@@ -1,7 +1,7 @@
 Welcome to the client_server wiki!
 
 
-Purpose is to have a server running on a remote machine,
+Purpose is to have a [server](https://github.com/martinmde/clint_server/wiki/server) running on a remote machine,
 checking user rights, storing data, providing data to client.
 
 The client shall display data using the .net framework.
