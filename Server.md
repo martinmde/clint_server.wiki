@@ -10,5 +10,5 @@ collaboration.
 
 The server directory looks like this:
 
-projects.txt (  accessible by all users)
-users.txt (  accessible by all users )
+[projects.txt](https://github.com/martinmde/clint_server/wiki/projects.txt) (  accessible by all users)\
+[users.txt](https://github.com/martinmde/clint_server/wiki/users.txt) (  accessible by all users )\
