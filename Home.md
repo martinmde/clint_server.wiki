@@ -6,4 +6,4 @@ checking user rights, storing data, providing data to client.
 
 The [client](https://github.com/martinmde/clint_server/wiki/client) shall display data using the .net framework.
 
-A browser based approach is not intended.
+A browser based approach on client side is not intended.
