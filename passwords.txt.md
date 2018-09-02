@@ -2,7 +2,7 @@ The passwords.txt looks like that:
 
 **mac1rt  hash  hashed_password_for_mac1rt**\
 **fle7rt  hash  hashed_password_for_fle7rt**\
-**rtf3eea nohash  new_unhashed_password_for_rtf3eaa\
+**rtf3eea nohash  new_unhashed_password_for_rtf3eaa**\
 **(none) (none)**
 
 (none) (none) tells the reader to stop reading passwords
