@@ -11,7 +11,7 @@ collaboration.
 The server directory looks like this (containing 6 projects):
 
 [projects.txt](https://github.com/martinmde/clint_server/wiki/projects.txt) (  accessible by all users)\
-[users.txt](https://github.com/martinmde/clint_server/wiki/users.txt) (  accessible by all users )\
+[users_roles_projects.txt](https://github.com/martinmde/clint_server/wiki/users_roles_projects.txt) (  accessible by all users )\
 [passwords.txt](https://github.com/martinmde/clint_server/wiki/passwords.txt) (  accessible only by server )\
 bml_050\
 bma450\
